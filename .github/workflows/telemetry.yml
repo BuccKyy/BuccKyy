@@ -1,15 +1,7 @@
 name: telemetry
 
 on:
-  schedule:
-    - cron: "17 3 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "tools/telemetry.py"
-      - "tools/fonts/**"
-      - ".github/workflows/telemetry.yml"
 
 permissions:
   contents: write

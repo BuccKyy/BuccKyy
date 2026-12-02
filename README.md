@@ -1,78 +1,42 @@
-<!--
-  MOBILE SUIT // BUCCKYY
-  Visual language sampled from the official Hathaway site (gundam-official.com/hathaway).
-  Backgrounds are cropped key-visual stills from that site (fan tribute, (c) Sotsu / Sunrise);
-  lettering, HUD and animation are original self-hosted SVGs in /assets (see tools/*.py).
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Tran Trung Duc — AI Engineer / Agent Systems" src="./assets/header-dark.svg" width="100%" />
+</picture>
 
-<p align="center">
-  <img width="100%" src="./assets/hero.svg?v=20261022e" alt="BuccKyy, Tran Trung Duc: Agentic AI Engineer in Ho Chi Minh City, open to remote roles." />
-</p>
+I design multi-agent backends and automation workflows where non-deterministic LLM outputs never trigger unverified external writes. Currently an AI Engineer / Agent Builder at **MaxflowAI** in Ho Chi Minh City, focused on durable state machines, API integrations, and evaluation harnesses.
 
-<a href="https://bucckyy.github.io"><img src="./assets/cta-portfolio.svg?v=20261022e" width="100%" alt="Enter portfolio" /></a>
+[Portfolio](https://bucckyy.github.io) | [LinkedIn](https://www.linkedin.com/in/tranductrung-ai/) | [Repositories](https://github.com/BuccKyy?tab=repositories) | [trantrungduc313@gmail.com](mailto:trantrungduc313@gmail.com)
 
-<p align="center">
-<a href="https://github.com/BuccKyy?tab=repositories"><img src="./assets/cta-repos.svg?v=20261022e" width="32.8%" alt="Repositories" /></a>
-<a href="https://bucckyy.github.io/TranTrungDuc-AI-Engineer-CV.pdf"><img src="./assets/cta-cv.svg?v=20261022e" width="32.8%" alt="Download CV (PDF)" /></a>
-<a href="mailto:trantrungduc313@gmail.com"><img src="./assets/cta-contact.svg?v=20261022e" width="32.8%" alt="Contact" /></a>
-</p>
+---
 
-<img width="100%" src="./assets/sec-01-pilot.svg?v=20261022e" alt="_01 PILOT" />
+### Selected systems
 
-<img width="100%" src="./assets/panel-pilot.svg?v=20261022e" alt="BuccKyy, Tran Trung Duc. AI Engineer at MaxflowAI, Ho Chi Minh City, UTC+7. Seeking AI and agent engineer roles, fully remote. Works with async-first remote teams worldwide. Focus: LLM agents, applied deep learning, edge AI." />
+| Repository | Focus | Stack |
+|---|---|---|
+| [**agent-reliability-kit**](https://github.com/BuccKyy/agent-reliability-kit) | Guardrail patterns for LLM agents: tool allow-listing, schema validation, retry-with-feedback, and labelled fallbacks with offline tests | Python |
+| [**payment-approval-agent-n8n**](https://github.com/BuccKyy/payment-approval-agent-n8n) | Event-driven approval workflow pairing LLM extraction and classification with finance checks, human gates, and Sheets audit history | n8n |
+| [**ai-news-agent-n8n**](https://github.com/BuccKyy/ai-news-agent-n8n) | Scheduled ingestion pipeline polling 27 RSS feeds, scoring relevance with an LLM, and dispatching filtered digests to Telegram | n8n |
+| [**prompt-master-for-codex**](https://github.com/BuccKyy/prompt-master-for-codex) | Codex workflow plugin converting rough engineering requests into scoped, testable execution specs | Python |
+| [**Deep-PPG-Research-Core**](https://github.com/BuccKyy/Deep-PPG-Research-Core) | Training and evaluation pipeline for cuffless blood pressure estimation from physiological PPG signals | Python, PyTorch |
+| [**Cuffless-BP-IoT-System**](https://github.com/BuccKyy/Cuffless-BP-IoT-System) | Real-time edge inference prototype connecting STM32 + MAX30102 hardware over Bluetooth to a mobile client | C, Kotlin |
 
-> I build **LLM agents that survive production**: routing, tool calls, structured outputs, validation and fallback loops that fail visibly instead of silently. I train deep models for physiological signals, ship the whole line from data to model to orchestration to edge, and like the hard part: getting neural nets to run **on-device**, not just in a notebook.
+---
 
-<img width="100%" src="./assets/sec-06-experience.svg?v=20261022e" alt="_02 EXPERIENCE" />
+### Experience & engineering focus
 
-<img width="100%" src="./assets/panel-exp-01.svg?v=20261022e" alt="AI Engineer / Agent Builder at MaxflowAI, 2026 to present: multi-agent systems for real clients across event ops, B2B sales automation, inventory logistics, email pipelines and HR; Python and JSON orchestration, event triggers, scheduled jobs, CRM / SMS / SMTP connectors, Playwright QA." />
-<img width="100%" src="./assets/panel-exp-02.svg?v=20261022e" alt="AI Engineer Intern at ITR VN, Nov 2024 to Jan 2025: PPG2BP-Net for cuffless blood pressure (SBP MAE 9.76, DBP MAE 5.25 mmHg), NumPy vectorisation cut latency about 40 percent, STM32 and MAX30102 prototype." />
-<img width="100%" src="./assets/panel-exp-03.svg?v=20261022e" alt="Product Reviewer / QA Collaborator at SNOW Vietnam, Apr to Oct 2025: reviewed AI AR filters and computer-vision effects and documented defect patterns." />
-<img width="100%" src="./assets/panel-awards.svg?v=20261022e" alt="VPBank Technology Hackathon 2025 Senior Track. Biomedical Engineering Innovation Competition 2025 Team Lead. B.Eng. Electronics and Telecommunication, VNU-HCM, GPA 3.4." />
+- **MaxflowAI** (Feb 2026 – Present, AI Engineer / Agent Builder): Shipped multi-agent workflows across sales, education, inventory, email, and HR for 700+ enterprise accounts. Built 12-table PostgreSQL schemas, Cloud Run webhook endpoints, Cloud Scheduler jobs, and deterministic Python/OCR reconciliation engines that reduced batch turnaround from 2–3 hours to under 3 minutes while cutting API token usage by >60% through context pruning and prompt caching. Backed deployments with Playwright QA and 500+ pytest tests.
+- **SNOW Vietnam** (Apr 2025 – Oct 2025, QA/QC Specialist): Isolated edge-case failures across AI image/video features and consumer apps under low light and occlusion; maintained reproducible Jira defect telemetry and CI/CD regression suites.
+- **ITR VN** (Nov 2024 – Feb 2025, AI Engineer Intern): Built Python, TensorFlow, and Keras signal-processing pipelines for PPG2BP-Net (~40% latency reduction via NumPy vectorization) alongside an STM32 + MAX30102 embedded C Bluetooth prototype.
 
-<img width="100%" src="./assets/sec-02-systems.svg?v=20261022e" alt="_03 SYSTEMS" />
+**Recognition & education:** VPBank Technology Hackathon (2025, Senior Track) | Biomedical Engineering Innovation Competition (2025, Team Lead) | University of Science, VNU-HCM (Electronics & Telecommunications, coursework completed 2021–2025).
 
-<img width="100%" src="./assets/panel-sys-01.svg?v=20261022e" alt="LLM and agents: Claude, OpenAI, LangChain, RAG, n8n" />
-<img width="100%" src="./assets/panel-sys-02.svg?v=20261022e" alt="ML and signals: PyTorch, TensorFlow, scikit-learn, NumPy, Pandas" />
-<img width="100%" src="./assets/panel-sys-03.svg?v=20261022e" alt="Edge and ship: Python, TypeScript, C, Kotlin, STM32" />
+---
 
-<img width="100%" src="./assets/sec-03-missions.svg" alt="_04 MISSIONS" />
+### Core stack
 
-<p align="center">
-<a href="https://github.com/BuccKyy/agent-reliability-kit"><img src="./assets/panel-ms-01.svg" width="49.4%" alt="agent-reliability-kit: tool-call validation, retry with error feedback and labelled fallback; simulated benchmark 71.9 to 97.0 percent correct" /></a>
-<a href="https://github.com/BuccKyy/payment-approval-agent-n8n"><img src="./assets/panel-ms-02.svg" width="49.4%" alt="payment-approval-agent-n8n: n8n workflow automating internal payment approvals with OpenAI" /></a>
-<a href="https://github.com/BuccKyy/ai-news-agent-n8n"><img src="./assets/panel-ms-03.svg" width="49.4%" alt="ai-news-agent-n8n: n8n agent scoring news from 27 RSS sources with Groq and sending alerts to Telegram" /></a>
-<a href="https://github.com/BuccKyy/prompt-master-for-codex"><img src="./assets/panel-ms-04.svg" width="49.4%" alt="prompt-master-for-codex: Codex plugin that turns rough requests into scoped, testable work" /></a>
-<a href="https://github.com/BuccKyy/Deep-PPG-Research-Core"><img src="./assets/panel-ms-05.svg" width="49.4%" alt="Deep-PPG-Research-Core: research framework for PPG-based blood pressure prediction" /></a>
-<a href="https://github.com/BuccKyy/Cuffless-BP-IoT-System"><img src="./assets/panel-ms-06.svg" width="49.4%" alt="Cuffless-BP-IoT-System: real-time cuffless blood pressure with edge AI on STM32 and Android" /></a>
-</p>
-
-<img width="100%" src="./assets/sec-04-telemetry.svg?v=20261022e" alt="_05 RECORD: stats and timeline" />
-
-<img width="100%" src="./assets/telemetry.svg?v=20261022e" alt="Stats: public contributions in the last 12 months, original public repositories, 2 awards, 5 client verticals at MaxflowAI." />
-<img width="100%" src="https://live-activity.vercel.app/activity.svg" alt="Contributions in the last 12 months from public repositories: yearly calendar, active days, longest and current streak, best day. Source: github.com/BuccKyy/live-activity" />
-<img width="100%" src="./assets/panel-timeline.svg" alt="Timeline 2021 to now: B.Eng. Electronics and Telecom 2021-2025; ITR VN intern Nov 2024 to Jan 2025; SNOW Vietnam Apr to Oct 2025; MaxflowAI from 2026; 2025 awards. Most client work lives in private repositories." />
-
-<img width="100%" src="./assets/sec-05-comms.svg?v=20261022e" alt="_06 CONTACT" />
-
-<p align="center">
-<a href="https://github.com/BuccKyy"><img src="./assets/panel-link-github.svg?v=20261022e" width="49.4%" alt="GitHub: BuccKyy" /></a>
-<a href="https://www.linkedin.com/in/tranductrung-ai/"><img src="./assets/panel-link-linkedin.svg?v=20261022e" width="49.4%" alt="LinkedIn: tranductrung-ai" /></a>
-<a href="https://bucckyy.github.io"><img src="./assets/panel-link-website.svg?v=20261022e" width="49.4%" alt="Website: bucckyy.github.io" /></a>
-<a href="mailto:trantrungduc313@gmail.com"><img src="./assets/panel-link-email.svg?v=20261022e" width="49.4%" alt="Email: trantrungduc313@gmail.com" /></a>
-</p>
-
-<details>
-<summary>Plain-text summary</summary>
-
-**Tran Trung Duc (BuccKyy)**, AI Engineer at MaxflowAI, Ho Chi Minh City. Seeking AI / agent engineer roles, fully remote; works with async-first teams worldwide.
-
-- **MaxflowAI (2026 to now):** multi-agent systems for real clients across event ops, B2B sales automation, inventory logistics, email pipelines and HR; Python and JSON orchestration, CRM / SMS / SMTP connectors, Playwright QA.
-- **ITR VN (Nov 2024 to Jan 2025):** PPG2BP-Net for cuffless blood pressure (SBP MAE 9.76, DBP MAE 5.25 mmHg); NumPy vectorisation cut latency about 40%; STM32 + MAX30102 prototype.
-- **SNOW Vietnam (Apr to Oct 2025):** product review and QA for AI AR filters and computer-vision effects.
-- **Awards:** VPBank Technology Hackathon 2025 (Senior Track); Biomedical Engineering Innovation Competition 2025 (Team Lead).
-- **Selected projects:** [agent-reliability-kit](https://github.com/BuccKyy/agent-reliability-kit) (validated tool-call loop, tested), [payment-approval-agent-n8n](https://github.com/BuccKyy/payment-approval-agent-n8n), [ai-news-agent-n8n](https://github.com/BuccKyy/ai-news-agent-n8n), [prompt-master-for-codex](https://github.com/BuccKyy/prompt-master-for-codex), [Deep-PPG-Research-Core](https://github.com/BuccKyy/Deep-PPG-Research-Core), [Cuffless-BP-IoT-System](https://github.com/BuccKyy/Cuffless-BP-IoT-System). Most client work is in private repositories.
-- **Education:** B.Eng. Electronics and Telecommunication, VNU-HCM, GPA 3.4 / 4.0.
-- **Links:** [Portfolio](https://bucckyy.github.io) · [CV (PDF)](https://bucckyy.github.io/TranTrungDuc-AI-Engineer-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/tranductrung-ai/) · trantrungduc313@gmail.com
-
-</details>
+| Area | Tools |
+|---|---|
+| Agents & automation | Claude API, OpenAI API, Gemini, MCP, n8n, Zapier, Make, finite state machines, idempotency tokens |
+| Backend & cloud | Python (Asyncio, Pydantic), FastAPI, Uvicorn, PostgreSQL, SQLite, Redis, Docker, Google Cloud Run, Cloud Scheduler |
+| Testing & tooling | Pytest, Playwright, Git, Linux CLI, HTML/CSS, JavaScript/TypeScript, Claude Code, Cursor, Codex |
