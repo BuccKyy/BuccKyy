@@ -6,7 +6,7 @@
 
 I design multi-agent backends and automation workflows where non-deterministic LLM outputs never trigger unverified external writes. Currently an AI Engineer / Agent Builder at **MaxflowAI** in Ho Chi Minh City, focused on durable state machines, API integrations, and evaluation harnesses.
 
-[Portfolio](https://bucckyy.github.io) | [LinkedIn](https://www.linkedin.com/in/tranductrung-ai/) | [Repositories](https://github.com/BuccKyy?tab=repositories) | [trantrungduc313@gmail.com](mailto:trantrungduc313@gmail.com)
+[Portfolio](https://bucckyy.github.io) | [LinkedIn](https://www.linkedin.com/in/tranductrung-ai/) | [Apify Store](https://apify.com/buccky) | [RAG Repair Kit](https://trantrungduc3.gumroad.com/l/fpynri) | [Repositories](https://github.com/BuccKyy?tab=repositories) | [trantrungduc313@gmail.com](mailto:trantrungduc313@gmail.com)
 
 ---
 
@@ -14,6 +14,9 @@ I design multi-agent backends and automation workflows where non-deterministic L
 
 | Repository | Focus | Stack |
 |---|---|---|
+| [**HelioHub**](https://github.com/BuccKyy/HelioHub) | Local-first iPhone health lab for Amazfit Helio Strap: recovery, strain, sleep, live HR, and 3D workout replays (listed in [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps)) | SwiftUI, SceneKit, WidgetKit |
+| [**apify-rag-docs-chunker**](https://github.com/BuccKyy/apify-rag-docs-chunker) | Apify Store Actor crawling static docs into clean heading-aware JSON chunks with version hints and SHA-256 dedup for RAG & MCP | Python, Apify |
+| [**apify-llm-token-compressor**](https://github.com/BuccKyy/apify-llm-token-compressor) | Apify Store Actor converting static HTML to compressed LLM-ready Markdown with exact per-page token savings stats | Python, Apify |
 | [**agent-reliability-kit**](https://github.com/BuccKyy/agent-reliability-kit) | Guardrail patterns for LLM agents: tool allow-listing, schema validation, retry-with-feedback, and labelled fallbacks with offline tests | Python |
 | [**payment-approval-agent-n8n**](https://github.com/BuccKyy/payment-approval-agent-n8n) | Event-driven approval workflow pairing LLM extraction and classification with finance checks, human gates, and Sheets audit history | n8n |
 | [**ai-news-agent-n8n**](https://github.com/BuccKyy/ai-news-agent-n8n) | Scheduled ingestion pipeline polling 27 RSS feeds, scoring relevance with an LLM, and dispatching filtered digests to Telegram | n8n |
